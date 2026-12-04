@@ -2,3 +2,5 @@
 # notes live outside this repository, in ../private/.
 .claude/
 _site/
+# The full CV stays private; the legacy URL is generated from CV_Public.pdf.
+/files/CV/CV.pdf
