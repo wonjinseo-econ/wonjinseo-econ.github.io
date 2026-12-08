@@ -178,8 +178,8 @@ main { min-width: 0; }
 .about p:last-child { margin-bottom: 0; }
 .about a { color: inherit; text-decoration-color: var(--line); }
 .about a:hover { text-decoration-color: var(--ink); }
-.research { margin-top: 44px; }
-.research > .section-title {
+.research, .activity-section { margin-top: 44px; }
+.research > .section-title, .activity-section > .section-title {
   margin-bottom: 28px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
@@ -238,6 +238,16 @@ details p {
   font-weight: 400;
   line-height: 1.7;
 }
+.activity-year { margin: 0 0 18px; color: var(--muted); font-size: 16px; font-weight: 600; line-height: 1.4; }
+.activity-year-group + .activity-year-group { margin-top: 28px; }
+.activity-list { list-style: none; margin: 0; padding: 0; }
+.activity-list > li { display: grid; grid-template-columns: 38px minmax(0, 1fr); column-gap: 18px; align-items: baseline; }
+.activity-list > li + li { margin-top: 19px; }
+.activity-date { color: var(--muted); font-size: 14px; line-height: 1.5; white-space: nowrap; }
+.activity-title { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.activity-meta { margin: 4px 0 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.grant-list > li { grid-template-columns: 64px minmax(0, 1fr); }
+.grant-list > li + li { margin-top: 24px; }
 footer {
   grid-column: 2;
   display: flex;
@@ -270,7 +280,7 @@ footer p { margin: 0; }
   .profile-button { padding: 6px 8px; gap: 5px; font-size: 13px; }
   .profile-button svg { width: 14px; height: 14px; }
   .section-title { font-size: 27px; margin-bottom: 19px; }
-  .research { margin-top: 35px; }
+  .research, .activity-section { margin-top: 35px; }
   h4 { font-size: 20px; }
   footer { margin-top: 36px; }
 }
@@ -305,5 +315,5 @@ footer p { margin: 0; }
   .skip-link, .theme-toggle { display: none; }
   .section-title { font-size: 22pt; }
   h4 { font-size: 14pt; }
-  .research-item { break-inside: avoid; }
+  .research-item, .activity-list > li { break-inside: avoid; }
 }
