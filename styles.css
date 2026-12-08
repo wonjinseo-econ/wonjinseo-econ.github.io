@@ -178,7 +178,8 @@ main { min-width: 0; }
 .about p:last-child { margin-bottom: 0; }
 .about a, .activity-title a { color: inherit; text-decoration-color: var(--line); }
 .about a:hover, .activity-title a:hover { text-decoration-color: var(--ink); }
-.research, .activity-section { margin-top: 64px; }
+.research, .activity-section { margin-top: 58px; }
+.research + .research { margin-top: 64px; }
 .about > .section-title, .research > .section-title, .activity-section > .section-title {
   margin-bottom: 28px;
   padding-bottom: 14px;
@@ -267,7 +268,8 @@ footer p { margin: 0; }
   .profile-button { padding: 6px 8px; gap: 5px; font-size: 13px; }
   .profile-button svg { width: 14px; height: 14px; }
   .section-title { font-size: 27px; margin-bottom: 19px; }
-  .research, .activity-section { margin-top: 56px; }
+  .research, .activity-section { margin-top: 50px; }
+  .research + .research { margin-top: 56px; }
   .paper-title { font-size: 20px; }
   footer { margin-top: 36px; }
 }
