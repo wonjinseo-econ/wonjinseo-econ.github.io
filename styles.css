@@ -193,7 +193,7 @@ main { min-width: 0; }
   line-height: 1.4;
   text-transform: uppercase;
 }
-.research-group + .research-group { margin-top: 36px; }
+.research-group + .research-group { margin-top: 45px; }
 .research-item + .research-item { margin-top: 29px; }
 h4 {
   margin: 0;
