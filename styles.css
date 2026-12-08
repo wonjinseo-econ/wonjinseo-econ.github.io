@@ -187,13 +187,13 @@ main { min-width: 0; }
 .research-group h3 {
   margin: 0 0 23px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
   letter-spacing: 0.1em;
   line-height: 1.4;
   text-transform: uppercase;
 }
-.research-group + .research-group { margin-top: 38px; padding-top: 30px; border-top: 1px solid var(--line); }
+.research-group + .research-group { margin-top: 88px; }
 .research-item + .research-item { margin-top: 29px; }
 h4 {
   margin: 0;
