@@ -208,6 +208,8 @@ main { min-width: 0; }
 }
 .paper-actions > a, summary {
   cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
   text-underline-offset: 0.26em;
 }
 details { display: contents; }
