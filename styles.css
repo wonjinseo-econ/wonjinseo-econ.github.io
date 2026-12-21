@@ -152,6 +152,9 @@ h1 {
 .profile-button svg { width: 15px; height: 15px; flex-shrink: 0; fill: currentColor; }
 .profile-button svg[hidden] { display: none; }
 .email-control { position: relative; display: inline-flex; }
+.email-label { display: grid; }
+.email-label > span { grid-area: 1 / 1; }
+.email-label-width { visibility: hidden; }
 .copy-status {
   position: absolute;
   width: 1px;
