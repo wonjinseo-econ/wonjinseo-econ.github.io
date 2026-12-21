@@ -195,8 +195,8 @@ main { min-width: 0; }
   text-wrap: pretty;
 }
 .paper-meta { margin: 7px 0 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
-.paper-meta .journal-name { color: var(--ink); }
 .paper-meta span, .activity-meta span { padding: 0 0.25em; }
+.paper-meta .revision-status { padding: 0; color: var(--ink); }
 .paper-meta a, .activity-title a { color: inherit; }
 .paper-actions {
   display: flex;
