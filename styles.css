@@ -150,23 +150,27 @@ h1 {
   background: var(--hover);
 }
 .profile-button svg { width: 15px; height: 15px; flex-shrink: 0; fill: currentColor; }
+.profile-button svg[hidden] { display: none; }
 .email-control { position: relative; display: inline-flex; }
-.copied-note {
+.copy-status {
   position: absolute;
-  bottom: 4px;
-  left: calc(100% + 8px);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.copy-error {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
   width: max-content;
-  max-width: 44px;
   color: var(--muted);
   font-size: 13px;
   line-height: 1;
-  text-align: left;
-  overflow-wrap: anywhere;
-  opacity: 0;
-  pointer-events: none;
 }
-.copied-note.is-visible { animation: copied-fade 1.5s ease forwards; }
-@keyframes copied-fade { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }
 main { min-width: 0; }
 .section-title {
   margin: 0 0 24px;
@@ -283,7 +287,6 @@ footer p { margin: 0; }
 @media (max-height: 680px) and (min-width: 741px) { .profile { position: static; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .copied-note.is-visible { animation: none; opacity: 1; }
 }
 @media print {
   :root, :root[data-theme="dark"] {
