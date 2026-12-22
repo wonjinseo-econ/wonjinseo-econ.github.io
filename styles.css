@@ -186,6 +186,13 @@ main { min-width: 0; }
 .about p:last-child { margin-bottom: 0; }
 .about a { color: inherit; text-decoration-color: var(--line); }
 .about a:hover { text-decoration-color: var(--ink); }
+.updates { margin-top: 32px; font-size: 17px; line-height: 1.5; break-inside: avoid; }
+.updates header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.updates h2 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.015em; }
+.updates ul { margin: 10px 0 0; padding-left: 1.15em; }
+.updates li { text-wrap: balance; }
+.updates li::marker { color: var(--accent); font-size: 0.85em; }
+.updates li + li { margin-top: 6px; }
 .research, .activity-section { margin-top: 58px; }
 .about > .section-title, .research > .section-title, .activity-section > .section-title {
   margin-bottom: 28px;
@@ -213,7 +220,7 @@ main { min-width: 0; }
   font-size: 14px;
   font-weight: 600;
 }
-.paper-actions > a, summary {
+.updates a, .paper-actions > a, summary {
   cursor: pointer;
   text-decoration: underline;
   text-decoration-color: var(--link-underline);
